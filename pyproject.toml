@@ -100,7 +100,7 @@ dev = [
 ]
 
 [tool.setuptools_scm]
-fallback_version = "9.2.0.dev283+gadc4c54cf"
+fallback_version = "9.2.0.dev284+g431f3e1f5"
 write_to = "src/_pytest/_version.py"
 
 [tool.black]
